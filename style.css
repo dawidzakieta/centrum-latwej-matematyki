@@ -139,6 +139,7 @@ body {
 }
 
 .btn:focus-visible,
+.privacy-settings-button:focus-visible,
 input:focus-visible,
 select:focus-visible {
   outline: 3px solid var(--primary);
@@ -559,6 +560,19 @@ select[aria-invalid="true"] {
 
 .footer-email:hover {
   text-decoration: underline;
+}
+
+.privacy-settings-button {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 4px;
+  border: 0;
+  border-radius: 4px;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
 }
 
 .footer-copyright {
